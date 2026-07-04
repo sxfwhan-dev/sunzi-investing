@@ -1,0 +1,7 @@
+interface:
+  display_name: "Sunzi Investing"
+  short_description: "Art of War-inspired investing risk and review framework"
+  default_prompt: "Use $sunzi-investing to analyze whether I should buy, sell, hold, or wait before making an investment decision."
+
+policy:
+  allow_implicit_invocation: true
